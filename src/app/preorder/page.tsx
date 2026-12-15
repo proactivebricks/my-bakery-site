@@ -8,7 +8,7 @@ export default function Preorder() {
         Preordering will be available soon. Please sign up for our newsletter to get notified when preorders open!
       </p>
       <p className="text-xl font-semibold text-center text-yellow-400 mt-4">
-        I'm not there yet
+        I&apos;m not there yet
       </p>
       <Link href="/" className="text-blue-400 hover:text-blue-300 transition-colors duration-300">
         Back to Home

@@ -6,7 +6,7 @@ const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   title: "Action Stopwatch",
-  description: "Revolutionary wearable stopwatch for athletes and coaches",
+  description: "A pressure-activated wearable stopwatch for athletes, coaches, and performance training.",
 };
 
 export default function RootLayout({
