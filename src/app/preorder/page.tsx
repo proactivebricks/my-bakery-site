@@ -1,18 +1,32 @@
 import Link from "next/link";
+import SiteNav from "../SiteNav";
 
 export default function Preorder() {
   return (
-    <div className="min-h-screen flex flex-col items-center justify-center p-8 gap-8 bg-gray-800">
-      <h1 className="text-3xl font-bold mb-4 text-white">Preorder Action Stopwatch</h1>
-      <p className="text-lg text-center max-w-xl text-gray-300">
-        Preordering will be available soon. Please sign up for our newsletter to get notified when preorders open!
-      </p>
-      <p className="text-xl font-semibold text-center text-yellow-400 mt-4">
-        I&apos;m not there yet
-      </p>
-      <Link href="/" className="text-blue-400 hover:text-blue-300 transition-colors duration-300">
-        Back to Home
-      </Link>
-    </div>
+    <main className="site-shell">
+      <SiteNav />
+      <div className="page-content launch-page">
+        <section className="launch-panel">
+          <div className="eyebrow"><span /> Early development</div>
+          <h1>Good things take<br /><em>a little time.</em></h1>
+          <p>
+            Action Stopwatch is still in concept and prototype development.
+            Preorders are not open yet, and product details are still being
+            validated.
+          </p>
+          <div className="launch-status">
+            <span className="status-dot" />
+            <span>Preorders are not available</span>
+          </div>
+          <div className="hero-actions launch-actions">
+            <Link href="/#product" className="button button-primary">Explore the concept</Link>
+            <Link href="/#market" className="button button-secondary">Read about the market</Link>
+          </div>
+          <p className="fine-print">
+            No payment or reservation is being collected on this page.
+          </p>
+        </section>
+      </div>
+    </main>
   );
-} 
+}
